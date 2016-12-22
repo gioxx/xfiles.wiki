@@ -1,4 +1,3 @@
-# Domande per partire
 _D: Domanda / R: Risposta_
 
 **D**: Non ho ancora capito come installare AdBlock Plus per Firefox e sottoscrivere la lista filtri ABP X Files, mi dai una mano?
