@@ -1,4 +1,4 @@
-Consulta l'elenco pagine qui di fianco, cercherò di raccogliere dati e materiale che possono tornare utile a ogni utilizzatore.
+Consulta l'elenco pagine qui di fianco, cercherò di raccogliere materiale e dati che possono certamente tornarti utili. Per comodità, replico la struttura pagine anche di seguito:
 
 ## Utilizzatore alle prime armi?
 * [Domande per partire](https://github.com/gioxx/xfiles/wiki/Domande-per-partire)
