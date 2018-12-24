@@ -1,4 +1,4 @@
-**AVM FRITZ!Box Synology Surveillance Home Mode Automation** - [Gioxx.org](https://gioxx.org/2018/12/24/synology-surveillance-station-home-mode-automatico-tramite-wifi/) - ©opyleft since 2018
+**ABP X Files** - [NoAds.it](https://xfiles.noads.it) - ©opyleft since 2007
 
 *Made with ♡ in Italy (Milan)*  
-*Bash, PHP, Notepad++ (Windows), Atom (macOS) and some patience :smirk:*
+*Firefox, Adblock Plus, VBScript, Git, Notepad++ (Windows), Atom (macOS) and a lot of patience.*
