@@ -20,3 +20,7 @@ Leggi: [gioxx.org/2014/08/28/pubblicita-causata-da-malware-estensioni-o-plugin-d
 La risposta è **sì**. Fa parte delle liste di filtri conosciute per AdBlock Plus e viene automaticamente inserita tra quelle sottoscritte con l'aggiornamento del componente aggiuntivo, a meno che tu non intervenga per la rimozione manuale.
 
 Leggi: [gioxx.org/2014/04/28/posso-rimuovere-la-warning-removal-list](https://gioxx.org/2014/04/28/posso-rimuovere-la-warning-removal-list/)
+
+### Il problema relativo ai redirect e popup di Plarium.com
+
+Segui le istruzioni contenute nell'articolo **How To Remove Plarium.com Redirect (Virus Removal Guide)** che puoi leggere all'indirizzo [malwaretips.com/blogs/remove-plarium-com-ads](https://malwaretips.com/blogs/remove-plarium-com-ads/).
