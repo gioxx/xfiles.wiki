@@ -12,8 +12,6 @@ Ti ricordo che gli indirizzi diretti delle liste aggiuntive sono [disponibili se
  https://raw.githubusercontent.com/gioxx/xfiles/master/siteblock.txt
  - **NoFacebookAds** (NFA):  
  https://raw.githubusercontent.com/gioxx/xfiles/master/facebook.txt
- - **NoCoin** (NoCoin):  
- https://raw.githubusercontent.com/gioxx/xfiles/master/nocoin.txt
 
 Fai ora clic su "**Salva i cambiamenti**" (il pulsante ti si caricherà nella parte destra alta della schermata, nda) per ottenere un risultato simile a questo:
 
