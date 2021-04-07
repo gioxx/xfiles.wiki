@@ -11,4 +11,4 @@ Prendendo a esempio il filtro `windowsblogitalia.com##AMP-AD`, questo permetter√
 
 ### Altri esempi
 * "**Blocking a background image (+link)**": https://github.com/gorhill/uBlock/issues/715#issuecomment-167200010
-* **Inline script tag filtering** (specifico per uBlock): https://github.com/gorhill/uBlock/wiki/Inline-script-tag-filtering
+* **Inline script tag filtering** (specifico per uBlock): https://github.com/gorhill/uBlock/wiki/Inline-script-tag-filtering (utile nel caso si incontri simpaticamente qualche script di questo tipo: https://github.com/sitexw/BlockAdBlock)
