@@ -8,3 +8,7 @@ Contrariamente all'esempio riportato qui sopra, dove il carattere jolly "*****" 
 
 **Bloccare un tag sulla pagina (o intero sito web) visitata**  
 Prendendo a esempio il filtro `windowsblogitalia.com##AMP-AD`, questo permetterà di bloccare e nascondere tutto ciò che viene richiamato nella pagina tramite `<amp-ad></amp-ad>`. Varrebbe alla stessa maniera per un `DIV` o uno `SPAN`, ecc.
+
+### Altri esempi
+* "**Blocking a background image (+link)**": https://github.com/gorhill/uBlock/issues/715#issuecomment-167200010
+* **Inline script tag filtering** (specifico per uBlock): https://github.com/gorhill/uBlock/wiki/Inline-script-tag-filtering
